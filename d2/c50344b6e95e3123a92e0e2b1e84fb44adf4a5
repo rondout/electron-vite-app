@@ -1,0 +1,14 @@
+src/main/index.ts
+  h_4f877a182ae887 1-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "d2c50344b6e95e3123a92e0e2b1e84fb44adf4a5",
+  "prompts": {},
+  "humans": {
+    "h_4f877a182ae887": {
+      "author": "shufei.han"
+    }
+  }
+}
