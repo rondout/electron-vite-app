@@ -1,0 +1,39 @@
+src/main/index.ts
+  f6772dff801409e2 9-10,13,17-119,122-123,126-129,131-132,150,162,183-192,194,199,219-225,232-237,239,252,257-264
+src/renderer/index.html
+  f6772dff801409e2 13
+package.json
+  f6772dff801409e2 26
+src/renderer/src/components/Video.vue
+  h_4f877a182ae887 12,103
+  f6772dff801409e2 10-11,13-50,55-70,77-102,104-150
+electron-builder.yml
+  f6772dff801409e2 1-2,15-16,23,34
+src/renderer/src/hooks/useMotionDetection.ts
+  f6772dff801409e2 1-311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "8c2f9858820c32334a7d3e46fe0eed8181912f37",
+  "prompts": {
+    "f6772dff801409e2": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "888bb932-3ff2-4e29-ab14-1ec9f70688f9",
+        "model": "copilot/auto"
+      },
+      "human_author": "shufei.han",
+      "messages": [],
+      "total_additions": 1119,
+      "total_deletions": 394,
+      "accepted_lines": 930,
+      "overriden_lines": 17
+    }
+  },
+  "humans": {
+    "h_4f877a182ae887": {
+      "author": "shufei.han"
+    }
+  }
+}
